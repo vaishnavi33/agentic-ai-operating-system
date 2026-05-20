@@ -1,0 +1,6 @@
+# Sample tasks for the Agentic AI Operating System
+# Lines starting with # are ignored
+
+Research NVIDIA earnings and summarize key AI market risks.
+Analyze AI chip market: compare NVIDIA and AMD, highlight competitive risks.
+Summarize semiconductor earnings trends and key supply chain risks for AI workloads.
